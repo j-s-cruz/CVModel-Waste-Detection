@@ -4,6 +4,12 @@ A computer vision pipeline that detects litter in real-world photos and sorts ea
 
 **Results:** F1 scores of **0.86–0.88** on every category, with precision up to **0.94**.
 
+<p align="center">
+  <img src="images/multi-object-detection.jpg" alt="YOLOv8 detecting paper and plastic items on a table, each labelled with a confidence score" width="420">
+  <br>
+  <em>Several items detected and classified in one cluttered scene</em>
+</p>
+
 📄 [Read the full report (PDF)](CPS_843_Final_Project.pdf)
 
 ## Results
